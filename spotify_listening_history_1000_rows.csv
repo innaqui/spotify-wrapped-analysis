@@ -1,0 +1,1001 @@
+user_id,play_date,artist,track,genre,minutes_played
+1,2024-01-01,Bad Bunny,Un Preview,Reggaeton,4.96
+1,2024-01-01,Coldplay,Viva La Vida,Rock,5.82
+1,2024-01-02,Bad Bunny,Nadie Sabe,Reggaeton,3.15
+1,2024-01-03,The Weeknd,Blinding Lights,Pop,2.48
+1,2024-01-03,Dua Lipa,Don't Start Now,Pop,5.71
+1,2024-01-03,Taylor Swift,Anti-Hero,Pop,3.87
+1,2024-01-03,The Weeknd,Starboy,Pop,3.26
+1,2024-01-04,Taylor Swift,Style,Pop,4.46
+1,2024-01-04,Dua Lipa,Levitating,Pop,5.16
+1,2024-01-04,Dua Lipa,Don't Start Now,Pop,2.61
+1,2024-01-04,Taylor Swift,Cruel Summer,Pop,5.47
+1,2024-01-04,Kendrick Lamar,DNA.,Hip-Hop,5.83
+1,2024-01-05,Drake,Headlines,Hip-Hop,2.28
+1,2024-01-05,Bad Bunny,Monaco,Reggaeton,4.25
+1,2024-01-05,Drake,Hotline Bling,Hip-Hop,5.51
+1,2024-01-05,Arctic Monkeys,Do I Wanna Know?,Rock,4.93
+1,2024-01-06,Coldplay,Yellow,Rock,5.6
+1,2024-01-06,Bad Bunny,Safaera,Reggaeton,3.78
+1,2024-01-06,Dua Lipa,Levitating,Pop,3.59
+1,2024-01-07,Kendrick Lamar,DNA.,Hip-Hop,4.53
+1,2024-01-07,Bad Bunny,Nadie Sabe,Reggaeton,3.22
+1,2024-01-07,Karol G,Mi Ex Tenía Razón,Reggaeton,3.25
+1,2024-01-07,Arctic Monkeys,Fluorescent Adolescent,Rock,5.53
+1,2024-01-08,Drake,Gods Plan,Hip-Hop,4.07
+1,2024-01-08,Arctic Monkeys,Fluorescent Adolescent,Rock,3.06
+1,2024-01-08,Arctic Monkeys,Fluorescent Adolescent,Rock,2.72
+1,2024-01-08,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.45
+1,2024-01-09,Bad Bunny,Un Preview,Reggaeton,5.74
+1,2024-01-09,Coldplay,Viva La Vida,Rock,4.59
+1,2024-01-09,Drake,Headlines,Hip-Hop,5.05
+1,2024-01-09,Coldplay,Yellow,Rock,5.09
+1,2024-01-10,Drake,One Dance,Hip-Hop,3.35
+1,2024-01-10,Drake,One Dance,Hip-Hop,4.97
+1,2024-01-10,Karol G,Ocean,Reggaeton,5.73
+1,2024-01-11,Karol G,Mi Ex Tenía Razón,Reggaeton,5.84
+1,2024-01-11,Dua Lipa,Don't Start Now,Pop,5.8
+1,2024-01-12,Peso Pluma,PRC,Regional Mexicano,4.98
+1,2024-01-12,Kendrick Lamar,HUMBLE.,Hip-Hop,5.83
+1,2024-01-12,Coldplay,Yellow,Rock,3.39
+1,2024-01-12,Karol G,Mi Ex Tenía Razón,Reggaeton,5.72
+1,2024-01-13,Coldplay,Yellow,Rock,4.37
+1,2024-01-13,Karol G,Ocean,Reggaeton,2.73
+1,2024-01-13,Coldplay,Viva La Vida,Rock,2.33
+1,2024-01-14,Kendrick Lamar,DNA.,Hip-Hop,5.89
+1,2024-01-14,Dua Lipa,Don't Start Now,Pop,4.47
+1,2024-01-15,The Weeknd,Starboy,Pop,3.93
+1,2024-01-15,Coldplay,Yellow,Rock,2.66
+1,2024-01-16,The Weeknd,Save Your Tears,Pop,3.48
+1,2024-01-17,Taylor Swift,Style,Pop,5.8
+1,2024-01-17,Taylor Swift,Anti-Hero,Pop,2.46
+1,2024-01-17,Arctic Monkeys,Do I Wanna Know?,Rock,4.45
+1,2024-01-17,Arctic Monkeys,Do I Wanna Know?,Rock,2.9
+1,2024-01-18,Bad Bunny,Monaco,Reggaeton,4.53
+1,2024-01-19,Taylor Swift,Lover,Pop,3.64
+1,2024-01-19,Peso Pluma,PRC,Regional Mexicano,2.44
+1,2024-01-19,Drake,Gods Plan,Hip-Hop,4.71
+1,2024-01-20,The Weeknd,Blinding Lights,Pop,2.97
+1,2024-01-20,Coldplay,Viva La Vida,Rock,3.31
+1,2024-01-20,Taylor Swift,Style,Pop,4.18
+1,2024-01-21,Arctic Monkeys,Fluorescent Adolescent,Rock,4.53
+1,2024-01-21,Taylor Swift,Style,Pop,4.9
+1,2024-01-21,Dua Lipa,Don't Start Now,Pop,5.64
+1,2024-01-21,Arctic Monkeys,505,Rock,5.82
+1,2024-01-21,Taylor Swift,Style,Pop,5.87
+1,2024-01-22,Karol G,Provenza,Reggaeton,5.4
+1,2024-01-22,Taylor Swift,Lover,Pop,2.98
+1,2024-01-22,Peso Pluma,PRC,Regional Mexicano,2.58
+1,2024-01-22,Dua Lipa,Levitating,Pop,4.25
+1,2024-01-22,Kendrick Lamar,DNA.,Hip-Hop,4.69
+1,2024-01-22,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.35
+1,2024-01-22,Arctic Monkeys,505,Rock,3.81
+1,2024-01-23,Arctic Monkeys,Do I Wanna Know?,Rock,3.75
+1,2024-01-23,Taylor Swift,Style,Pop,2.19
+1,2024-01-23,Bad Bunny,Monaco,Reggaeton,5.08
+1,2024-01-23,Coldplay,Yellow,Rock,3.28
+1,2024-01-24,The Weeknd,Die For You,Pop,2.87
+1,2024-01-24,Arctic Monkeys,Fluorescent Adolescent,Rock,4.9
+1,2024-01-25,Drake,Started From The Bottom,Hip-Hop,2.93
+1,2024-01-25,Arctic Monkeys,505,Rock,4.67
+1,2024-01-25,Bad Bunny,Nadie Sabe,Reggaeton,4.21
+1,2024-01-25,Taylor Swift,Lover,Pop,4.53
+1,2024-01-26,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.24
+1,2024-01-26,Coldplay,Yellow,Rock,2.66
+1,2024-01-26,Kendrick Lamar,DNA.,Hip-Hop,5.39
+1,2024-01-27,The Weeknd,Starboy,Pop,5.47
+1,2024-01-27,Arctic Monkeys,Do I Wanna Know?,Rock,5.6
+1,2024-01-27,Dua Lipa,Levitating,Pop,5.18
+1,2024-01-27,Dua Lipa,Levitating,Pop,5.38
+1,2024-01-28,Coldplay,Yellow,Rock,2.08
+1,2024-01-29,Bad Bunny,Un Preview,Reggaeton,5.55
+1,2024-01-29,Dua Lipa,Don't Start Now,Pop,3.3
+1,2024-01-29,The Weeknd,Starboy,Pop,2.69
+1,2024-01-29,Drake,Hotline Bling,Hip-Hop,4.74
+1,2024-01-30,Dua Lipa,Levitating,Pop,2.06
+1,2024-01-30,Bad Bunny,Un Preview,Reggaeton,5.21
+1,2024-01-30,Taylor Swift,Lover,Pop,4.49
+1,2024-01-31,Coldplay,Viva La Vida,Rock,5.55
+1,2024-01-31,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.3
+1,2024-01-31,Arctic Monkeys,Do I Wanna Know?,Rock,4.75
+1,2024-02-01,Peso Pluma,PRC,Regional Mexicano,2.67
+1,2024-02-02,Karol G,TQG,Reggaeton,4.96
+1,2024-02-02,Kendrick Lamar,HUMBLE.,Hip-Hop,3.29
+1,2024-02-03,Kendrick Lamar,Alright,Hip-Hop,5.97
+1,2024-02-04,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.88
+1,2024-02-04,Taylor Swift,Lover,Pop,3.07
+1,2024-02-04,Bad Bunny,Monaco,Reggaeton,3.72
+1,2024-02-05,Kendrick Lamar,HUMBLE.,Hip-Hop,5.19
+1,2024-02-06,Taylor Swift,Lover,Pop,5.53
+1,2024-02-07,Drake,Headlines,Hip-Hop,3.04
+1,2024-02-07,Karol G,Mi Ex Tenía Razón,Reggaeton,2.64
+1,2024-02-08,Drake,One Dance,Hip-Hop,2.04
+1,2024-02-08,Taylor Swift,Cruel Summer,Pop,5.13
+1,2024-02-08,The Weeknd,Die For You,Pop,5.23
+1,2024-02-08,Bad Bunny,Monaco,Reggaeton,4.11
+1,2024-02-09,Bad Bunny,Un Preview,Reggaeton,4.79
+1,2024-02-10,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.66
+1,2024-02-10,Karol G,TQG,Reggaeton,5.27
+1,2024-02-10,Arctic Monkeys,Fluorescent Adolescent,Rock,2.37
+1,2024-02-10,Kendrick Lamar,Alright,Hip-Hop,4.84
+1,2024-02-11,Kendrick Lamar,Alright,Hip-Hop,2.56
+1,2024-02-11,Peso Pluma,PRC,Regional Mexicano,5.62
+1,2024-02-11,Dua Lipa,Don't Start Now,Pop,3.79
+1,2024-02-12,Drake,Headlines,Hip-Hop,2.27
+1,2024-02-12,The Weeknd,Save Your Tears,Pop,5.06
+1,2024-02-13,Bad Bunny,Monaco,Reggaeton,5.23
+1,2024-02-13,Drake,Hotline Bling,Hip-Hop,5.76
+1,2024-02-14,Taylor Swift,Anti-Hero,Pop,3.59
+1,2024-02-16,Coldplay,Viva La Vida,Rock,5.23
+1,2024-02-16,Coldplay,Viva La Vida,Rock,4.52
+1,2024-02-16,The Weeknd,Starboy,Pop,4.8
+1,2024-02-18,Drake,Hotline Bling,Hip-Hop,3.02
+1,2024-02-18,Coldplay,Viva La Vida,Rock,3.27
+1,2024-02-19,Karol G,Mi Ex Tenía Razón,Reggaeton,4.93
+1,2024-02-19,Taylor Swift,Lover,Pop,4.65
+1,2024-02-19,The Weeknd,Save Your Tears,Pop,2.85
+1,2024-02-20,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.95
+1,2024-02-21,Coldplay,Yellow,Rock,2.26
+1,2024-02-21,Kendrick Lamar,HUMBLE.,Hip-Hop,4.25
+1,2024-02-21,Dua Lipa,Don't Start Now,Pop,4.55
+1,2024-02-21,The Weeknd,Die For You,Pop,4.68
+1,2024-02-22,Karol G,Ocean,Reggaeton,3.66
+1,2024-02-22,Coldplay,Viva La Vida,Rock,3.18
+1,2024-02-22,Karol G,Mi Ex Tenía Razón,Reggaeton,5.17
+1,2024-02-23,Taylor Swift,Style,Pop,4.34
+1,2024-02-23,Coldplay,Viva La Vida,Rock,3.45
+1,2024-02-24,Dua Lipa,Levitating,Pop,5.78
+1,2024-02-24,Karol G,Mi Ex Tenía Razón,Reggaeton,4.57
+1,2024-02-24,Bad Bunny,Nadie Sabe,Reggaeton,5.93
+1,2024-02-25,The Weeknd,Blinding Lights,Pop,5.05
+1,2024-02-25,Arctic Monkeys,R U Mine?,Rock,5.49
+1,2024-02-25,Drake,Started From The Bottom,Hip-Hop,3.19
+1,2024-02-26,The Weeknd,Die For You,Pop,3.55
+1,2024-02-26,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.05
+1,2024-02-27,Karol G,Provenza,Reggaeton,2.05
+1,2024-02-27,Coldplay,Viva La Vida,Rock,5.0
+1,2024-02-27,Arctic Monkeys,505,Rock,2.12
+1,2024-02-27,Bad Bunny,Nadie Sabe,Reggaeton,2.31
+1,2024-02-27,Bad Bunny,Un Preview,Reggaeton,2.0
+1,2024-02-28,Coldplay,Yellow,Rock,3.6
+1,2024-02-28,Dua Lipa,Levitating,Pop,4.6
+1,2024-02-28,Karol G,Provenza,Reggaeton,3.42
+1,2024-02-28,Karol G,Ocean,Reggaeton,4.03
+1,2024-02-28,Taylor Swift,Cruel Summer,Pop,2.64
+1,2024-02-28,The Weeknd,Blinding Lights,Pop,5.1
+1,2024-02-29,Peso Pluma,PRC,Regional Mexicano,3.04
+1,2024-02-29,Drake,Headlines,Hip-Hop,2.72
+1,2024-03-01,Drake,Started From The Bottom,Hip-Hop,2.4
+1,2024-03-01,Coldplay,Viva La Vida,Rock,5.92
+1,2024-03-02,Kendrick Lamar,Alright,Hip-Hop,3.3
+1,2024-03-02,Dua Lipa,Levitating,Pop,4.45
+1,2024-03-02,Dua Lipa,Don't Start Now,Pop,5.72
+1,2024-03-02,Kendrick Lamar,DNA.,Hip-Hop,3.93
+1,2024-03-03,Dua Lipa,Don't Start Now,Pop,5.26
+1,2024-03-03,Kendrick Lamar,DNA.,Hip-Hop,4.24
+1,2024-03-04,Bad Bunny,Un Preview,Reggaeton,4.37
+1,2024-03-04,Taylor Swift,Anti-Hero,Pop,3.44
+1,2024-03-05,Dua Lipa,Levitating,Pop,3.92
+1,2024-03-05,Kendrick Lamar,DNA.,Hip-Hop,3.29
+1,2024-03-05,Arctic Monkeys,505,Rock,3.71
+1,2024-03-05,Karol G,Ocean,Reggaeton,3.47
+1,2024-03-06,Kendrick Lamar,Alright,Hip-Hop,3.42
+1,2024-03-06,Arctic Monkeys,Fluorescent Adolescent,Rock,2.31
+1,2024-03-07,Arctic Monkeys,Fluorescent Adolescent,Rock,4.61
+1,2024-03-07,The Weeknd,Starboy,Pop,4.6
+1,2024-03-08,The Weeknd,Save Your Tears,Pop,5.51
+1,2024-03-09,Kendrick Lamar,DNA.,Hip-Hop,2.67
+1,2024-03-09,Kendrick Lamar,Alright,Hip-Hop,4.45
+1,2024-03-09,The Weeknd,Die For You,Pop,5.92
+1,2024-03-09,Kendrick Lamar,HUMBLE.,Hip-Hop,3.57
+1,2024-03-09,Arctic Monkeys,Fluorescent Adolescent,Rock,2.62
+1,2024-03-09,Karol G,Mi Ex Tenía Razón,Reggaeton,4.31
+1,2024-03-09,Dua Lipa,Don't Start Now,Pop,3.94
+1,2024-03-10,Coldplay,Yellow,Rock,3.34
+1,2024-03-10,Karol G,Provenza,Reggaeton,2.98
+1,2024-03-10,Peso Pluma,PRC,Regional Mexicano,2.6
+1,2024-03-10,Bad Bunny,Un Preview,Reggaeton,5.51
+1,2024-03-10,The Weeknd,Die For You,Pop,4.83
+1,2024-03-10,The Weeknd,Die For You,Pop,4.35
+1,2024-03-14,Kendrick Lamar,DNA.,Hip-Hop,4.34
+1,2024-03-14,Arctic Monkeys,R U Mine?,Rock,3.73
+1,2024-03-14,The Weeknd,Blinding Lights,Pop,5.75
+1,2024-03-15,Taylor Swift,Lover,Pop,5.74
+1,2024-03-15,Coldplay,Viva La Vida,Rock,5.69
+1,2024-03-15,Kendrick Lamar,HUMBLE.,Hip-Hop,5.29
+1,2024-03-16,Coldplay,Yellow,Rock,3.42
+1,2024-03-16,Dua Lipa,Levitating,Pop,5.95
+1,2024-03-16,Dua Lipa,Don't Start Now,Pop,3.86
+1,2024-03-16,Kendrick Lamar,Alright,Hip-Hop,4.26
+1,2024-03-17,Drake,Hotline Bling,Hip-Hop,3.65
+1,2024-03-17,Coldplay,Viva La Vida,Rock,4.38
+1,2024-03-17,Coldplay,Yellow,Rock,3.15
+1,2024-03-17,Taylor Swift,Style,Pop,4.43
+1,2024-03-18,Arctic Monkeys,R U Mine?,Rock,4.99
+1,2024-03-18,Drake,Gods Plan,Hip-Hop,3.32
+1,2024-03-18,Bad Bunny,Nadie Sabe,Reggaeton,4.81
+1,2024-03-19,Arctic Monkeys,R U Mine?,Rock,2.46
+1,2024-03-19,Arctic Monkeys,505,Rock,4.33
+1,2024-03-19,Dua Lipa,Levitating,Pop,5.52
+1,2024-03-20,Bad Bunny,Un Preview,Reggaeton,4.77
+1,2024-03-21,Karol G,TQG,Reggaeton,2.25
+1,2024-03-22,Peso Pluma,PRC,Regional Mexicano,4.51
+1,2024-03-22,Taylor Swift,Lover,Pop,2.37
+1,2024-03-22,Kendrick Lamar,Alright,Hip-Hop,5.27
+1,2024-03-22,Arctic Monkeys,R U Mine?,Rock,5.51
+1,2024-03-22,Bad Bunny,Monaco,Reggaeton,3.67
+1,2024-03-23,Karol G,Provenza,Reggaeton,2.99
+1,2024-03-23,Bad Bunny,Monaco,Reggaeton,5.64
+1,2024-03-24,Taylor Swift,Anti-Hero,Pop,3.84
+1,2024-03-24,Kendrick Lamar,Alright,Hip-Hop,4.21
+1,2024-03-24,Coldplay,Yellow,Rock,4.63
+1,2024-03-24,Dua Lipa,Levitating,Pop,4.37
+1,2024-03-24,Karol G,Ocean,Reggaeton,3.59
+1,2024-03-24,Dua Lipa,Don't Start Now,Pop,3.02
+1,2024-03-24,Drake,Started From The Bottom,Hip-Hop,4.52
+1,2024-03-26,Kendrick Lamar,HUMBLE.,Hip-Hop,5.86
+1,2024-03-26,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.66
+1,2024-03-26,Coldplay,Viva La Vida,Rock,5.39
+1,2024-03-26,Bad Bunny,Monaco,Reggaeton,2.06
+1,2024-03-27,Peso Pluma,PRC,Regional Mexicano,2.43
+1,2024-03-27,Drake,Headlines,Hip-Hop,4.6
+1,2024-03-27,Dua Lipa,Levitating,Pop,4.87
+1,2024-03-27,Karol G,Ocean,Reggaeton,2.79
+1,2024-03-27,Bad Bunny,Monaco,Reggaeton,4.72
+1,2024-03-28,Bad Bunny,Un Preview,Reggaeton,3.37
+1,2024-03-29,Dua Lipa,Levitating,Pop,4.37
+1,2024-03-30,Taylor Swift,Style,Pop,5.82
+1,2024-03-30,The Weeknd,Starboy,Pop,2.32
+1,2024-03-30,Karol G,Mi Ex Tenía Razón,Reggaeton,4.13
+1,2024-03-30,Kendrick Lamar,HUMBLE.,Hip-Hop,4.35
+1,2024-03-31,Kendrick Lamar,Alright,Hip-Hop,3.56
+1,2024-03-31,The Weeknd,Blinding Lights,Pop,3.66
+1,2024-04-01,Drake,Headlines,Hip-Hop,3.76
+1,2024-04-01,Arctic Monkeys,505,Rock,4.81
+1,2024-04-01,Bad Bunny,Monaco,Reggaeton,2.95
+1,2024-04-01,Kendrick Lamar,Alright,Hip-Hop,4.33
+1,2024-04-02,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.89
+1,2024-04-02,Bad Bunny,Un Preview,Reggaeton,5.89
+1,2024-04-03,Dua Lipa,Don't Start Now,Pop,2.43
+1,2024-04-03,Karol G,Ocean,Reggaeton,5.42
+1,2024-04-04,Drake,One Dance,Hip-Hop,4.39
+1,2024-04-04,Taylor Swift,Lover,Pop,3.95
+1,2024-04-05,Drake,One Dance,Hip-Hop,5.95
+1,2024-04-05,Drake,Gods Plan,Hip-Hop,3.36
+1,2024-04-05,Taylor Swift,Blank Space,Pop,4.2
+1,2024-04-05,Arctic Monkeys,Fluorescent Adolescent,Rock,4.23
+1,2024-04-06,Arctic Monkeys,Do I Wanna Know?,Rock,4.83
+1,2024-04-06,Dua Lipa,Don't Start Now,Pop,3.56
+1,2024-04-07,Bad Bunny,Safaera,Reggaeton,3.59
+1,2024-04-07,Drake,Hotline Bling,Hip-Hop,5.45
+1,2024-04-07,Arctic Monkeys,505,Rock,4.55
+1,2024-04-07,Taylor Swift,Style,Pop,4.53
+1,2024-04-08,Bad Bunny,Monaco,Reggaeton,3.65
+1,2024-04-08,Bad Bunny,Nadie Sabe,Reggaeton,5.89
+1,2024-04-08,Drake,Headlines,Hip-Hop,2.31
+1,2024-04-08,Kendrick Lamar,Alright,Hip-Hop,2.3
+1,2024-04-08,Karol G,Ocean,Reggaeton,5.92
+1,2024-04-08,Karol G,Provenza,Reggaeton,4.99
+1,2024-04-09,Dua Lipa,Levitating,Pop,2.57
+1,2024-04-09,Drake,Headlines,Hip-Hop,5.63
+1,2024-04-09,Arctic Monkeys,Do I Wanna Know?,Rock,2.18
+1,2024-04-09,Bad Bunny,Monaco,Reggaeton,2.04
+1,2024-04-09,Arctic Monkeys,505,Rock,3.53
+1,2024-04-10,Karol G,TQG,Reggaeton,4.17
+1,2024-04-11,Drake,Headlines,Hip-Hop,5.92
+1,2024-04-11,Bad Bunny,Safaera,Reggaeton,4.36
+1,2024-04-11,The Weeknd,Starboy,Pop,3.31
+1,2024-04-11,Peso Pluma,PRC,Regional Mexicano,4.09
+1,2024-04-11,Bad Bunny,Un Preview,Reggaeton,4.12
+1,2024-04-12,Drake,Headlines,Hip-Hop,2.15
+1,2024-04-13,Dua Lipa,Don't Start Now,Pop,2.72
+1,2024-04-13,Kendrick Lamar,Alright,Hip-Hop,2.08
+1,2024-04-13,Coldplay,Yellow,Rock,3.74
+1,2024-04-13,The Weeknd,Starboy,Pop,4.43
+1,2024-04-14,Taylor Swift,Blank Space,Pop,3.66
+1,2024-04-14,The Weeknd,Starboy,Pop,4.58
+1,2024-04-14,Bad Bunny,Nadie Sabe,Reggaeton,3.75
+1,2024-04-14,Drake,Started From The Bottom,Hip-Hop,4.59
+1,2024-04-16,Coldplay,Yellow,Rock,3.08
+1,2024-04-16,Drake,Gods Plan,Hip-Hop,3.58
+1,2024-04-16,Karol G,Ocean,Reggaeton,2.03
+1,2024-04-16,Bad Bunny,Monaco,Reggaeton,2.1
+1,2024-04-17,Dua Lipa,Levitating,Pop,2.48
+1,2024-04-17,Taylor Swift,Style,Pop,3.89
+1,2024-04-18,Dua Lipa,Levitating,Pop,4.43
+1,2024-04-18,The Weeknd,Blinding Lights,Pop,5.88
+1,2024-04-18,Coldplay,Yellow,Rock,5.72
+1,2024-04-18,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.41
+1,2024-04-18,Peso Pluma,PRC,Regional Mexicano,2.78
+1,2024-04-18,Taylor Swift,Lover,Pop,5.02
+1,2024-04-18,Arctic Monkeys,Fluorescent Adolescent,Rock,4.98
+1,2024-04-19,Coldplay,Yellow,Rock,5.64
+1,2024-04-20,The Weeknd,Starboy,Pop,5.26
+1,2024-04-20,Kendrick Lamar,Alright,Hip-Hop,5.38
+1,2024-04-20,Drake,Headlines,Hip-Hop,4.95
+1,2024-04-20,Bad Bunny,Monaco,Reggaeton,5.27
+1,2024-04-21,Karol G,TQG,Reggaeton,5.27
+1,2024-04-22,Dua Lipa,Don't Start Now,Pop,2.28
+1,2024-04-22,Taylor Swift,Style,Pop,5.99
+1,2024-04-22,Dua Lipa,Don't Start Now,Pop,2.08
+1,2024-04-22,Drake,Hotline Bling,Hip-Hop,3.6
+1,2024-04-23,Bad Bunny,Un Preview,Reggaeton,2.68
+1,2024-04-23,Kendrick Lamar,Alright,Hip-Hop,5.33
+1,2024-04-23,The Weeknd,Starboy,Pop,4.52
+1,2024-04-23,Kendrick Lamar,DNA.,Hip-Hop,2.98
+1,2024-04-24,Peso Pluma,PRC,Regional Mexicano,3.13
+1,2024-04-24,Kendrick Lamar,HUMBLE.,Hip-Hop,4.05
+1,2024-04-25,Coldplay,Viva La Vida,Rock,2.01
+1,2024-04-25,Taylor Swift,Style,Pop,3.43
+1,2024-04-25,Drake,Started From The Bottom,Hip-Hop,3.62
+1,2024-04-26,The Weeknd,Die For You,Pop,2.13
+1,2024-04-26,Peso Pluma,PRC,Regional Mexicano,5.15
+1,2024-04-26,Karol G,Provenza,Reggaeton,2.32
+1,2024-04-27,Bad Bunny,Un Preview,Reggaeton,4.26
+1,2024-04-27,Coldplay,Viva La Vida,Rock,4.57
+1,2024-04-27,Arctic Monkeys,505,Rock,4.84
+1,2024-04-27,Kendrick Lamar,DNA.,Hip-Hop,4.06
+1,2024-04-27,Coldplay,Yellow,Rock,5.13
+1,2024-04-27,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.68
+1,2024-04-28,Taylor Swift,Lover,Pop,5.1
+1,2024-04-28,Drake,Headlines,Hip-Hop,2.63
+1,2024-04-29,Karol G,TQG,Reggaeton,5.22
+1,2024-04-29,Dua Lipa,Levitating,Pop,3.62
+1,2024-04-30,Dua Lipa,Don't Start Now,Pop,5.36
+1,2024-05-01,Karol G,Ocean,Reggaeton,2.62
+1,2024-05-01,Coldplay,Yellow,Rock,4.36
+1,2024-05-01,Drake,Started From The Bottom,Hip-Hop,4.72
+1,2024-05-01,Taylor Swift,Style,Pop,5.26
+1,2024-05-01,Karol G,Provenza,Reggaeton,2.46
+1,2024-05-03,The Weeknd,Die For You,Pop,5.39
+1,2024-05-03,Taylor Swift,Anti-Hero,Pop,4.03
+1,2024-05-04,Drake,Gods Plan,Hip-Hop,4.37
+1,2024-05-05,Drake,Headlines,Hip-Hop,4.38
+1,2024-05-05,Kendrick Lamar,HUMBLE.,Hip-Hop,4.28
+1,2024-05-06,Karol G,Mi Ex Tenía Razón,Reggaeton,2.61
+1,2024-05-06,Arctic Monkeys,R U Mine?,Rock,4.07
+1,2024-05-06,Coldplay,Viva La Vida,Rock,4.5
+1,2024-05-06,Kendrick Lamar,DNA.,Hip-Hop,2.95
+1,2024-05-07,Kendrick Lamar,Alright,Hip-Hop,5.0
+1,2024-05-07,Kendrick Lamar,HUMBLE.,Hip-Hop,4.07
+1,2024-05-08,Coldplay,Yellow,Rock,5.24
+1,2024-05-08,Kendrick Lamar,Alright,Hip-Hop,5.12
+1,2024-05-08,Coldplay,Viva La Vida,Rock,2.69
+1,2024-05-09,Taylor Swift,Blank Space,Pop,3.64
+1,2024-05-09,Bad Bunny,Safaera,Reggaeton,4.12
+1,2024-05-09,The Weeknd,Die For You,Pop,5.09
+1,2024-05-10,Kendrick Lamar,Alright,Hip-Hop,2.31
+1,2024-05-11,Peso Pluma,PRC,Regional Mexicano,3.26
+1,2024-05-11,Karol G,Provenza,Reggaeton,5.29
+1,2024-05-11,Karol G,Provenza,Reggaeton,3.54
+1,2024-05-12,Coldplay,Yellow,Rock,2.99
+1,2024-05-12,Bad Bunny,Monaco,Reggaeton,5.19
+1,2024-05-12,Coldplay,Yellow,Rock,4.12
+1,2024-05-12,Peso Pluma,PRC,Regional Mexicano,5.89
+1,2024-05-13,Dua Lipa,Don't Start Now,Pop,3.6
+1,2024-05-13,Coldplay,Viva La Vida,Rock,3.74
+1,2024-05-13,Coldplay,Yellow,Rock,3.83
+1,2024-05-13,Coldplay,Viva La Vida,Rock,4.84
+1,2024-05-13,The Weeknd,Save Your Tears,Pop,5.9
+1,2024-05-14,Karol G,Mi Ex Tenía Razón,Reggaeton,5.52
+1,2024-05-14,Karol G,Mi Ex Tenía Razón,Reggaeton,4.88
+1,2024-05-14,Dua Lipa,Don't Start Now,Pop,2.72
+1,2024-05-15,Bad Bunny,Monaco,Reggaeton,3.47
+1,2024-05-16,Dua Lipa,Levitating,Pop,2.32
+1,2024-05-16,Karol G,Mi Ex Tenía Razón,Reggaeton,2.82
+1,2024-05-16,Arctic Monkeys,Fluorescent Adolescent,Rock,3.94
+1,2024-05-16,Karol G,Ocean,Reggaeton,2.77
+1,2024-05-16,Arctic Monkeys,Fluorescent Adolescent,Rock,5.34
+1,2024-05-17,Karol G,Ocean,Reggaeton,5.96
+1,2024-05-17,Taylor Swift,Lover,Pop,2.13
+1,2024-05-18,Coldplay,Viva La Vida,Rock,3.84
+1,2024-05-18,Karol G,Provenza,Reggaeton,5.73
+1,2024-05-18,Coldplay,Yellow,Rock,4.51
+1,2024-05-19,Bad Bunny,Un Preview,Reggaeton,6.0
+1,2024-05-20,Bad Bunny,Monaco,Reggaeton,3.62
+1,2024-05-21,Bad Bunny,Nadie Sabe,Reggaeton,4.44
+1,2024-05-21,The Weeknd,Blinding Lights,Pop,4.39
+1,2024-05-21,Taylor Swift,Blank Space,Pop,3.15
+1,2024-05-22,Arctic Monkeys,R U Mine?,Rock,5.97
+1,2024-05-22,Taylor Swift,Lover,Pop,3.5
+1,2024-05-22,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.0
+1,2024-05-22,Peso Pluma,PRC,Regional Mexicano,2.8
+1,2024-05-23,Bad Bunny,Nadie Sabe,Reggaeton,2.36
+1,2024-05-23,The Weeknd,Save Your Tears,Pop,3.79
+1,2024-05-23,Dua Lipa,Don't Start Now,Pop,5.9
+1,2024-05-24,Dua Lipa,Don't Start Now,Pop,2.36
+1,2024-05-24,Arctic Monkeys,R U Mine?,Rock,3.12
+1,2024-05-24,Taylor Swift,Anti-Hero,Pop,5.6
+1,2024-05-25,The Weeknd,Starboy,Pop,2.46
+1,2024-05-26,Bad Bunny,Safaera,Reggaeton,3.39
+1,2024-05-26,Dua Lipa,Levitating,Pop,4.38
+1,2024-05-26,Taylor Swift,Style,Pop,2.49
+1,2024-05-26,Peso Pluma,PRC,Regional Mexicano,5.18
+1,2024-05-26,Peso Pluma,PRC,Regional Mexicano,4.01
+1,2024-05-27,Dua Lipa,Levitating,Pop,2.51
+1,2024-05-27,Taylor Swift,Lover,Pop,5.14
+1,2024-05-27,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.71
+1,2024-05-28,Drake,Started From The Bottom,Hip-Hop,5.91
+1,2024-05-28,Dua Lipa,Levitating,Pop,4.07
+1,2024-05-28,Arctic Monkeys,R U Mine?,Rock,3.52
+1,2024-05-28,Coldplay,Viva La Vida,Rock,2.37
+1,2024-05-29,The Weeknd,Die For You,Pop,4.25
+1,2024-05-29,Karol G,TQG,Reggaeton,2.09
+1,2024-05-30,The Weeknd,Blinding Lights,Pop,3.05
+1,2024-05-30,Coldplay,Viva La Vida,Rock,4.17
+1,2024-05-30,Drake,Headlines,Hip-Hop,2.61
+1,2024-05-31,Drake,Gods Plan,Hip-Hop,4.48
+1,2024-05-31,The Weeknd,Die For You,Pop,4.17
+1,2024-05-31,Taylor Swift,Anti-Hero,Pop,2.46
+1,2024-05-31,Bad Bunny,Nadie Sabe,Reggaeton,3.62
+1,2024-05-31,Bad Bunny,Nadie Sabe,Reggaeton,2.14
+1,2024-05-31,Bad Bunny,Safaera,Reggaeton,4.31
+1,2024-06-01,Drake,One Dance,Hip-Hop,2.62
+1,2024-06-01,The Weeknd,Save Your Tears,Pop,2.52
+1,2024-06-02,Drake,Gods Plan,Hip-Hop,3.9
+1,2024-06-02,Kendrick Lamar,HUMBLE.,Hip-Hop,3.68
+1,2024-06-02,Karol G,TQG,Reggaeton,2.44
+1,2024-06-02,Kendrick Lamar,Alright,Hip-Hop,5.57
+1,2024-06-02,Dua Lipa,Levitating,Pop,3.99
+1,2024-06-03,Bad Bunny,Un Preview,Reggaeton,3.66
+1,2024-06-03,The Weeknd,Starboy,Pop,2.84
+1,2024-06-03,Bad Bunny,Nadie Sabe,Reggaeton,4.96
+1,2024-06-04,Arctic Monkeys,505,Rock,2.85
+1,2024-06-04,The Weeknd,Blinding Lights,Pop,2.91
+1,2024-06-04,Dua Lipa,Don't Start Now,Pop,3.34
+1,2024-06-04,Taylor Swift,Blank Space,Pop,3.72
+1,2024-06-05,Dua Lipa,Levitating,Pop,2.92
+1,2024-06-05,The Weeknd,Blinding Lights,Pop,4.56
+1,2024-06-05,The Weeknd,Save Your Tears,Pop,4.07
+1,2024-06-06,Dua Lipa,Don't Start Now,Pop,4.89
+1,2024-06-06,Taylor Swift,Blank Space,Pop,3.95
+1,2024-06-07,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.84
+1,2024-06-07,Drake,One Dance,Hip-Hop,2.09
+1,2024-06-07,Taylor Swift,Style,Pop,3.66
+1,2024-06-07,Taylor Swift,Style,Pop,3.52
+1,2024-06-08,The Weeknd,Blinding Lights,Pop,4.4
+1,2024-06-08,Bad Bunny,Monaco,Reggaeton,5.59
+1,2024-06-08,Taylor Swift,Cruel Summer,Pop,3.85
+1,2024-06-08,Kendrick Lamar,DNA.,Hip-Hop,5.76
+1,2024-06-08,Karol G,TQG,Reggaeton,3.95
+1,2024-06-08,Bad Bunny,Nadie Sabe,Reggaeton,4.55
+1,2024-06-09,Coldplay,Viva La Vida,Rock,2.07
+1,2024-06-09,Coldplay,Yellow,Rock,2.6
+1,2024-06-09,Dua Lipa,Don't Start Now,Pop,5.83
+1,2024-06-10,Arctic Monkeys,R U Mine?,Rock,2.85
+1,2024-06-10,Taylor Swift,Style,Pop,2.67
+1,2024-06-11,Arctic Monkeys,Fluorescent Adolescent,Rock,3.1
+1,2024-06-11,Peso Pluma,PRC,Regional Mexicano,2.57
+1,2024-06-11,Coldplay,Yellow,Rock,2.69
+1,2024-06-12,Drake,One Dance,Hip-Hop,2.6
+1,2024-06-12,Taylor Swift,Lover,Pop,5.88
+1,2024-06-12,Peso Pluma,PRC,Regional Mexicano,3.85
+1,2024-06-12,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.17
+1,2024-06-13,Dua Lipa,Don't Start Now,Pop,2.56
+1,2024-06-13,Bad Bunny,Monaco,Reggaeton,5.26
+1,2024-06-13,Karol G,TQG,Reggaeton,2.93
+1,2024-06-13,Drake,Gods Plan,Hip-Hop,4.61
+1,2024-06-14,Kendrick Lamar,DNA.,Hip-Hop,4.27
+1,2024-06-15,Kendrick Lamar,DNA.,Hip-Hop,5.4
+1,2024-06-15,Bad Bunny,Monaco,Reggaeton,4.18
+1,2024-06-15,Bad Bunny,Safaera,Reggaeton,4.63
+1,2024-06-15,The Weeknd,Die For You,Pop,4.67
+1,2024-06-16,Arctic Monkeys,R U Mine?,Rock,3.0
+1,2024-06-16,Coldplay,Viva La Vida,Rock,2.9
+1,2024-06-16,Bad Bunny,Safaera,Reggaeton,2.21
+1,2024-06-16,Bad Bunny,Monaco,Reggaeton,5.62
+1,2024-06-17,Karol G,Provenza,Reggaeton,2.0
+1,2024-06-17,Coldplay,Yellow,Rock,5.97
+1,2024-06-18,Coldplay,Yellow,Rock,2.42
+1,2024-06-18,Karol G,Mi Ex Tenía Razón,Reggaeton,3.29
+1,2024-06-18,Arctic Monkeys,Do I Wanna Know?,Rock,5.08
+1,2024-06-19,Dua Lipa,Don't Start Now,Pop,5.73
+1,2024-06-20,The Weeknd,Blinding Lights,Pop,2.79
+1,2024-06-20,The Weeknd,Blinding Lights,Pop,2.46
+1,2024-06-21,Taylor Swift,Blank Space,Pop,3.0
+1,2024-06-21,Coldplay,Yellow,Rock,5.35
+1,2024-06-21,Bad Bunny,Nadie Sabe,Reggaeton,2.59
+1,2024-06-21,Dua Lipa,Don't Start Now,Pop,5.08
+1,2024-06-22,Bad Bunny,Nadie Sabe,Reggaeton,2.39
+1,2024-06-23,Coldplay,Viva La Vida,Rock,2.67
+1,2024-06-23,Coldplay,Yellow,Rock,4.66
+1,2024-06-23,Taylor Swift,Lover,Pop,3.74
+1,2024-06-23,Taylor Swift,Anti-Hero,Pop,5.67
+1,2024-06-23,Drake,Headlines,Hip-Hop,5.06
+1,2024-06-24,Dua Lipa,Levitating,Pop,2.61
+1,2024-06-24,Karol G,Mi Ex Tenía Razón,Reggaeton,4.73
+1,2024-06-24,Taylor Swift,Style,Pop,2.87
+1,2024-06-24,Coldplay,Yellow,Rock,4.31
+1,2024-06-25,The Weeknd,Die For You,Pop,4.07
+1,2024-06-26,Bad Bunny,Monaco,Reggaeton,3.82
+1,2024-06-26,Dua Lipa,Don't Start Now,Pop,4.5
+1,2024-06-26,Karol G,Mi Ex Tenía Razón,Reggaeton,3.64
+1,2024-06-26,Coldplay,Yellow,Rock,2.37
+1,2024-06-26,Dua Lipa,Don't Start Now,Pop,4.29
+1,2024-06-26,Peso Pluma,PRC,Regional Mexicano,3.06
+1,2024-06-26,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.96
+1,2024-06-27,Dua Lipa,Don't Start Now,Pop,2.36
+1,2024-06-27,Taylor Swift,Anti-Hero,Pop,5.28
+1,2024-06-27,Peso Pluma,PRC,Regional Mexicano,2.13
+1,2024-06-27,Karol G,TQG,Reggaeton,2.17
+1,2024-06-27,Bad Bunny,Safaera,Reggaeton,5.58
+1,2024-06-29,Coldplay,Yellow,Rock,3.13
+1,2024-06-29,Bad Bunny,Un Preview,Reggaeton,4.11
+1,2024-06-29,Peso Pluma,PRC,Regional Mexicano,3.92
+1,2024-07-01,Dua Lipa,Don't Start Now,Pop,2.38
+1,2024-07-01,Kendrick Lamar,HUMBLE.,Hip-Hop,2.17
+1,2024-07-01,Karol G,Mi Ex Tenía Razón,Reggaeton,5.0
+1,2024-07-01,Kendrick Lamar,HUMBLE.,Hip-Hop,2.94
+1,2024-07-02,Karol G,TQG,Reggaeton,3.1
+1,2024-07-02,Kendrick Lamar,Alright,Hip-Hop,4.06
+1,2024-07-02,Dua Lipa,Don't Start Now,Pop,4.01
+1,2024-07-02,Dua Lipa,Levitating,Pop,4.11
+1,2024-07-04,Bad Bunny,Un Preview,Reggaeton,5.65
+1,2024-07-04,Dua Lipa,Don't Start Now,Pop,2.04
+1,2024-07-04,Taylor Swift,Lover,Pop,5.43
+1,2024-07-05,The Weeknd,Die For You,Pop,5.8
+1,2024-07-05,The Weeknd,Blinding Lights,Pop,3.19
+1,2024-07-05,Peso Pluma,PRC,Regional Mexicano,3.01
+1,2024-07-05,Dua Lipa,Don't Start Now,Pop,5.92
+1,2024-07-06,Dua Lipa,Levitating,Pop,4.31
+1,2024-07-06,Coldplay,Viva La Vida,Rock,3.59
+1,2024-07-06,Dua Lipa,Don't Start Now,Pop,4.16
+1,2024-07-06,Bad Bunny,Monaco,Reggaeton,4.58
+1,2024-07-07,Arctic Monkeys,R U Mine?,Rock,4.97
+1,2024-07-07,Karol G,TQG,Reggaeton,5.71
+1,2024-07-07,Dua Lipa,Levitating,Pop,4.91
+1,2024-07-08,Karol G,Mi Ex Tenía Razón,Reggaeton,4.08
+1,2024-07-08,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.58
+1,2024-07-09,Arctic Monkeys,R U Mine?,Rock,2.27
+1,2024-07-10,Coldplay,Yellow,Rock,4.81
+1,2024-07-10,The Weeknd,Save Your Tears,Pop,4.58
+1,2024-07-10,Karol G,TQG,Reggaeton,4.05
+1,2024-07-10,Bad Bunny,Un Preview,Reggaeton,2.06
+1,2024-07-10,Arctic Monkeys,505,Rock,5.97
+1,2024-07-10,Taylor Swift,Anti-Hero,Pop,5.15
+1,2024-07-10,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.18
+1,2024-07-10,Drake,Hotline Bling,Hip-Hop,2.19
+1,2024-07-11,Taylor Swift,Lover,Pop,2.23
+1,2024-07-11,Coldplay,Yellow,Rock,2.7
+1,2024-07-11,Karol G,TQG,Reggaeton,5.64
+1,2024-07-12,Drake,Hotline Bling,Hip-Hop,4.77
+1,2024-07-13,Bad Bunny,Monaco,Reggaeton,2.38
+1,2024-07-13,The Weeknd,Die For You,Pop,4.84
+1,2024-07-13,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.36
+1,2024-07-13,Drake,One Dance,Hip-Hop,5.43
+1,2024-07-14,Karol G,Ocean,Reggaeton,5.37
+1,2024-07-14,Arctic Monkeys,Do I Wanna Know?,Rock,3.77
+1,2024-07-14,Kendrick Lamar,DNA.,Hip-Hop,5.49
+1,2024-07-14,Peso Pluma,PRC,Regional Mexicano,5.46
+1,2024-07-16,Kendrick Lamar,Alright,Hip-Hop,5.68
+1,2024-07-16,Karol G,Ocean,Reggaeton,5.93
+1,2024-07-16,Taylor Swift,Style,Pop,5.92
+1,2024-07-16,Bad Bunny,Un Preview,Reggaeton,5.76
+1,2024-07-16,Arctic Monkeys,Do I Wanna Know?,Rock,4.07
+1,2024-07-16,Peso Pluma,PRC,Regional Mexicano,2.97
+1,2024-07-16,Taylor Swift,Cruel Summer,Pop,2.72
+1,2024-07-17,Peso Pluma,PRC,Regional Mexicano,6.0
+1,2024-07-19,Kendrick Lamar,DNA.,Hip-Hop,4.62
+1,2024-07-19,Bad Bunny,Safaera,Reggaeton,4.45
+1,2024-07-19,Coldplay,Viva La Vida,Rock,2.42
+1,2024-07-19,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.36
+1,2024-07-20,Dua Lipa,Levitating,Pop,4.48
+1,2024-07-20,Karol G,TQG,Reggaeton,5.21
+1,2024-07-21,Dua Lipa,Levitating,Pop,5.67
+1,2024-07-21,The Weeknd,Save Your Tears,Pop,3.48
+1,2024-07-22,Bad Bunny,Un Preview,Reggaeton,2.91
+1,2024-07-22,Karol G,Mi Ex Tenía Razón,Reggaeton,5.22
+1,2024-07-22,The Weeknd,Blinding Lights,Pop,2.07
+1,2024-07-23,Karol G,Provenza,Reggaeton,2.84
+1,2024-07-23,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.07
+1,2024-07-23,Drake,Hotline Bling,Hip-Hop,4.99
+1,2024-07-24,Drake,One Dance,Hip-Hop,5.9
+1,2024-07-25,Arctic Monkeys,R U Mine?,Rock,3.03
+1,2024-07-25,Kendrick Lamar,Alright,Hip-Hop,3.71
+1,2024-07-26,Dua Lipa,Don't Start Now,Pop,4.23
+1,2024-07-26,Coldplay,Yellow,Rock,3.64
+1,2024-07-26,Dua Lipa,Levitating,Pop,4.99
+1,2024-07-27,Arctic Monkeys,505,Rock,2.25
+1,2024-07-28,Dua Lipa,Don't Start Now,Pop,4.45
+1,2024-07-28,Dua Lipa,Levitating,Pop,5.49
+1,2024-07-28,Bad Bunny,Un Preview,Reggaeton,2.99
+1,2024-07-28,Taylor Swift,Anti-Hero,Pop,3.45
+1,2024-07-28,Coldplay,Yellow,Rock,4.21
+1,2024-07-28,Coldplay,Yellow,Rock,4.08
+1,2024-07-29,Kendrick Lamar,Alright,Hip-Hop,3.4
+1,2024-07-29,The Weeknd,Save Your Tears,Pop,4.65
+1,2024-07-29,Drake,Hotline Bling,Hip-Hop,2.91
+1,2024-07-30,Bad Bunny,Monaco,Reggaeton,4.96
+1,2024-07-31,Karol G,Mi Ex Tenía Razón,Reggaeton,5.97
+1,2024-07-31,Kendrick Lamar,DNA.,Hip-Hop,4.17
+1,2024-07-31,Peso Pluma,PRC,Regional Mexicano,2.8
+1,2024-08-01,The Weeknd,Starboy,Pop,2.07
+1,2024-08-01,Dua Lipa,Levitating,Pop,5.64
+1,2024-08-01,Drake,One Dance,Hip-Hop,4.55
+1,2024-08-01,Drake,Started From The Bottom,Hip-Hop,4.89
+1,2024-08-02,Arctic Monkeys,R U Mine?,Rock,5.54
+1,2024-08-02,Dua Lipa,Don't Start Now,Pop,4.08
+1,2024-08-02,Peso Pluma,PRC,Regional Mexicano,2.51
+1,2024-08-02,Kendrick Lamar,DNA.,Hip-Hop,2.16
+1,2024-08-03,Kendrick Lamar,DNA.,Hip-Hop,4.88
+1,2024-08-03,Drake,Gods Plan,Hip-Hop,5.72
+1,2024-08-04,Dua Lipa,Don't Start Now,Pop,5.21
+1,2024-08-04,Taylor Swift,Lover,Pop,3.28
+1,2024-08-04,Karol G,Mi Ex Tenía Razón,Reggaeton,3.12
+1,2024-08-05,Drake,Gods Plan,Hip-Hop,2.15
+1,2024-08-05,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.26
+1,2024-08-06,Drake,Hotline Bling,Hip-Hop,4.08
+1,2024-08-06,Kendrick Lamar,Alright,Hip-Hop,2.3
+1,2024-08-07,Karol G,Mi Ex Tenía Razón,Reggaeton,3.08
+1,2024-08-07,Taylor Swift,Lover,Pop,3.88
+1,2024-08-07,Arctic Monkeys,R U Mine?,Rock,5.6
+1,2024-08-07,Arctic Monkeys,Do I Wanna Know?,Rock,2.81
+1,2024-08-08,Bad Bunny,Un Preview,Reggaeton,3.4
+1,2024-08-08,Drake,Started From The Bottom,Hip-Hop,3.73
+1,2024-08-08,Taylor Swift,Lover,Pop,4.57
+1,2024-08-09,Taylor Swift,Lover,Pop,5.17
+1,2024-08-10,Drake,Gods Plan,Hip-Hop,5.38
+1,2024-08-10,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.22
+1,2024-08-11,The Weeknd,Die For You,Pop,5.52
+1,2024-08-11,Kendrick Lamar,HUMBLE.,Hip-Hop,5.63
+1,2024-08-11,Kendrick Lamar,DNA.,Hip-Hop,2.34
+1,2024-08-11,Taylor Swift,Anti-Hero,Pop,3.49
+1,2024-08-12,Drake,One Dance,Hip-Hop,5.5
+1,2024-08-12,Taylor Swift,Anti-Hero,Pop,5.57
+1,2024-08-13,Bad Bunny,Nadie Sabe,Reggaeton,3.89
+1,2024-08-13,Karol G,Mi Ex Tenía Razón,Reggaeton,5.28
+1,2024-08-14,The Weeknd,Save Your Tears,Pop,4.38
+1,2024-08-14,Bad Bunny,Monaco,Reggaeton,2.48
+1,2024-08-14,Karol G,Mi Ex Tenía Razón,Reggaeton,4.78
+1,2024-08-15,Karol G,TQG,Reggaeton,5.94
+1,2024-08-15,Karol G,Provenza,Reggaeton,5.49
+1,2024-08-15,Coldplay,Yellow,Rock,2.13
+1,2024-08-16,The Weeknd,Die For You,Pop,5.58
+1,2024-08-16,Drake,One Dance,Hip-Hop,2.04
+1,2024-08-17,Karol G,Mi Ex Tenía Razón,Reggaeton,4.37
+1,2024-08-17,Taylor Swift,Style,Pop,2.34
+1,2024-08-17,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.65
+1,2024-08-18,Coldplay,Yellow,Rock,2.36
+1,2024-08-18,The Weeknd,Starboy,Pop,3.64
+1,2024-08-18,Kendrick Lamar,HUMBLE.,Hip-Hop,5.63
+1,2024-08-18,Arctic Monkeys,505,Rock,5.46
+1,2024-08-18,Arctic Monkeys,Do I Wanna Know?,Rock,3.91
+1,2024-08-18,Taylor Swift,Lover,Pop,4.29
+1,2024-08-19,The Weeknd,Blinding Lights,Pop,3.41
+1,2024-08-19,Karol G,TQG,Reggaeton,5.75
+1,2024-08-20,Kendrick Lamar,HUMBLE.,Hip-Hop,3.4
+1,2024-08-20,Taylor Swift,Style,Pop,3.42
+1,2024-08-20,Taylor Swift,Anti-Hero,Pop,2.88
+1,2024-08-20,Drake,One Dance,Hip-Hop,4.46
+1,2024-08-20,Arctic Monkeys,505,Rock,3.59
+1,2024-08-20,The Weeknd,Blinding Lights,Pop,3.22
+1,2024-08-21,Taylor Swift,Cruel Summer,Pop,3.35
+1,2024-08-21,The Weeknd,Die For You,Pop,4.93
+1,2024-08-21,Kendrick Lamar,DNA.,Hip-Hop,2.97
+1,2024-08-22,Arctic Monkeys,505,Rock,3.08
+1,2024-08-23,Karol G,Provenza,Reggaeton,3.63
+1,2024-08-23,Coldplay,Viva La Vida,Rock,5.94
+1,2024-08-23,Kendrick Lamar,HUMBLE.,Hip-Hop,2.99
+1,2024-08-23,Dua Lipa,Don't Start Now,Pop,2.51
+1,2024-08-24,Drake,One Dance,Hip-Hop,4.94
+1,2024-08-24,Coldplay,Viva La Vida,Rock,3.12
+1,2024-08-24,Coldplay,Viva La Vida,Rock,3.61
+1,2024-08-26,Peso Pluma,PRC,Regional Mexicano,3.05
+1,2024-08-26,Arctic Monkeys,R U Mine?,Rock,3.66
+1,2024-08-26,Arctic Monkeys,Do I Wanna Know?,Rock,4.28
+1,2024-08-27,Dua Lipa,Levitating,Pop,5.2
+1,2024-08-27,Taylor Swift,Anti-Hero,Pop,5.98
+1,2024-08-28,Bad Bunny,Nadie Sabe,Reggaeton,2.7
+1,2024-08-28,Karol G,Provenza,Reggaeton,4.06
+1,2024-08-28,Kendrick Lamar,HUMBLE.,Hip-Hop,2.06
+1,2024-08-29,The Weeknd,Save Your Tears,Pop,2.82
+1,2024-08-29,Drake,Started From The Bottom,Hip-Hop,4.73
+1,2024-08-29,Peso Pluma,PRC,Regional Mexicano,3.31
+1,2024-08-29,Taylor Swift,Blank Space,Pop,2.15
+1,2024-08-29,Coldplay,Viva La Vida,Rock,4.76
+1,2024-08-29,The Weeknd,Die For You,Pop,5.09
+1,2024-08-30,Coldplay,Yellow,Rock,2.88
+1,2024-09-02,Arctic Monkeys,Do I Wanna Know?,Rock,5.16
+1,2024-09-02,Coldplay,Yellow,Rock,3.44
+1,2024-09-03,Drake,One Dance,Hip-Hop,2.74
+1,2024-09-03,Drake,Hotline Bling,Hip-Hop,3.57
+1,2024-09-03,Drake,Started From The Bottom,Hip-Hop,2.94
+1,2024-09-04,Drake,Hotline Bling,Hip-Hop,2.28
+1,2024-09-04,The Weeknd,Die For You,Pop,4.16
+1,2024-09-04,Taylor Swift,Blank Space,Pop,3.86
+1,2024-09-04,Drake,Hotline Bling,Hip-Hop,4.52
+1,2024-09-05,Coldplay,Viva La Vida,Rock,3.92
+1,2024-09-05,Bad Bunny,Un Preview,Reggaeton,3.84
+1,2024-09-06,The Weeknd,Starboy,Pop,4.25
+1,2024-09-07,The Weeknd,Blinding Lights,Pop,5.21
+1,2024-09-07,Coldplay,Yellow,Rock,2.21
+1,2024-09-07,Arctic Monkeys,Fluorescent Adolescent,Rock,2.45
+1,2024-09-08,The Weeknd,Blinding Lights,Pop,2.17
+1,2024-09-08,Bad Bunny,Nadie Sabe,Reggaeton,4.71
+1,2024-09-09,Taylor Swift,Cruel Summer,Pop,5.95
+1,2024-09-09,The Weeknd,Save Your Tears,Pop,3.54
+1,2024-09-10,The Weeknd,Die For You,Pop,3.95
+1,2024-09-10,Kendrick Lamar,HUMBLE.,Hip-Hop,2.82
+1,2024-09-11,Drake,Started From The Bottom,Hip-Hop,4.64
+1,2024-09-11,Dua Lipa,Levitating,Pop,2.08
+1,2024-09-12,Karol G,Mi Ex Tenía Razón,Reggaeton,2.39
+1,2024-09-12,Kendrick Lamar,HUMBLE.,Hip-Hop,3.94
+1,2024-09-13,Taylor Swift,Blank Space,Pop,2.77
+1,2024-09-13,Coldplay,Yellow,Rock,5.38
+1,2024-09-13,Coldplay,Yellow,Rock,3.28
+1,2024-09-13,Bad Bunny,Safaera,Reggaeton,5.1
+1,2024-09-15,Arctic Monkeys,505,Rock,4.08
+1,2024-09-16,Drake,Hotline Bling,Hip-Hop,5.32
+1,2024-09-16,Taylor Swift,Lover,Pop,5.99
+1,2024-09-16,Drake,Hotline Bling,Hip-Hop,2.74
+1,2024-09-17,Taylor Swift,Lover,Pop,5.53
+1,2024-09-17,Bad Bunny,Un Preview,Reggaeton,4.2
+1,2024-09-17,Dua Lipa,Levitating,Pop,4.94
+1,2024-09-18,Drake,Headlines,Hip-Hop,4.62
+1,2024-09-18,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.2
+1,2024-09-19,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.64
+1,2024-09-19,Coldplay,Viva La Vida,Rock,4.72
+1,2024-09-19,Arctic Monkeys,Fluorescent Adolescent,Rock,4.45
+1,2024-09-19,The Weeknd,Die For You,Pop,5.26
+1,2024-09-20,Kendrick Lamar,HUMBLE.,Hip-Hop,2.14
+1,2024-09-20,Taylor Swift,Blank Space,Pop,3.54
+1,2024-09-20,Karol G,TQG,Reggaeton,5.08
+1,2024-09-20,Bad Bunny,Un Preview,Reggaeton,5.98
+1,2024-09-20,Dua Lipa,Levitating,Pop,4.56
+1,2024-09-21,Peso Pluma,PRC,Regional Mexicano,2.62
+1,2024-09-21,Drake,Hotline Bling,Hip-Hop,2.06
+1,2024-09-21,Peso Pluma,PRC,Regional Mexicano,3.52
+1,2024-09-22,Bad Bunny,Monaco,Reggaeton,2.85
+1,2024-09-22,Bad Bunny,Un Preview,Reggaeton,4.01
+1,2024-09-22,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.68
+1,2024-09-22,Kendrick Lamar,Alright,Hip-Hop,4.07
+1,2024-09-23,Arctic Monkeys,505,Rock,4.41
+1,2024-09-23,Karol G,Ocean,Reggaeton,2.82
+1,2024-09-23,Dua Lipa,Levitating,Pop,3.36
+1,2024-09-23,Karol G,Provenza,Reggaeton,5.51
+1,2024-09-23,Arctic Monkeys,Do I Wanna Know?,Rock,3.92
+1,2024-09-24,Drake,Gods Plan,Hip-Hop,2.88
+1,2024-09-24,Coldplay,Viva La Vida,Rock,3.32
+1,2024-09-24,Taylor Swift,Anti-Hero,Pop,3.18
+1,2024-09-24,Kendrick Lamar,Alright,Hip-Hop,5.68
+1,2024-09-25,Dua Lipa,Don't Start Now,Pop,4.33
+1,2024-09-26,Coldplay,Yellow,Rock,5.2
+1,2024-09-27,Kendrick Lamar,HUMBLE.,Hip-Hop,4.93
+1,2024-09-27,Taylor Swift,Anti-Hero,Pop,4.03
+1,2024-09-28,Arctic Monkeys,Do I Wanna Know?,Rock,4.55
+1,2024-09-28,Dua Lipa,Levitating,Pop,2.31
+1,2024-09-29,Karol G,TQG,Reggaeton,2.47
+1,2024-09-29,Drake,Hotline Bling,Hip-Hop,5.39
+1,2024-09-29,Arctic Monkeys,Do I Wanna Know?,Rock,4.41
+1,2024-09-29,The Weeknd,Save Your Tears,Pop,4.94
+1,2024-09-30,Arctic Monkeys,Fluorescent Adolescent,Rock,5.31
+1,2024-09-30,Coldplay,Yellow,Rock,5.8
+1,2024-09-30,Taylor Swift,Style,Pop,4.72
+1,2024-10-01,Kendrick Lamar,HUMBLE.,Hip-Hop,5.49
+1,2024-10-03,Peso Pluma,PRC,Regional Mexicano,2.45
+1,2024-10-03,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.68
+1,2024-10-03,Arctic Monkeys,Fluorescent Adolescent,Rock,4.77
+1,2024-10-04,Drake,One Dance,Hip-Hop,3.71
+1,2024-10-04,Coldplay,Viva La Vida,Rock,5.34
+1,2024-10-04,Coldplay,Viva La Vida,Rock,3.1
+1,2024-10-04,Karol G,TQG,Reggaeton,5.75
+1,2024-10-05,Taylor Swift,Anti-Hero,Pop,5.27
+1,2024-10-06,Taylor Swift,Anti-Hero,Pop,3.47
+1,2024-10-06,Karol G,Provenza,Reggaeton,5.35
+1,2024-10-07,Kendrick Lamar,Alright,Hip-Hop,5.04
+1,2024-10-07,The Weeknd,Blinding Lights,Pop,3.69
+1,2024-10-07,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.92
+1,2024-10-07,Taylor Swift,Lover,Pop,5.29
+1,2024-10-07,The Weeknd,Die For You,Pop,5.59
+1,2024-10-07,Karol G,Mi Ex Tenía Razón,Reggaeton,4.62
+1,2024-10-08,Taylor Swift,Cruel Summer,Pop,4.86
+1,2024-10-08,The Weeknd,Die For You,Pop,3.01
+1,2024-10-09,Arctic Monkeys,505,Rock,2.56
+1,2024-10-09,Taylor Swift,Style,Pop,3.93
+1,2024-10-09,Karol G,Ocean,Reggaeton,3.65
+1,2024-10-09,Taylor Swift,Anti-Hero,Pop,3.71
+1,2024-10-09,Dua Lipa,Don't Start Now,Pop,4.82
+1,2024-10-10,Bad Bunny,Safaera,Reggaeton,5.72
+1,2024-10-10,Dua Lipa,Levitating,Pop,4.55
+1,2024-10-11,Bad Bunny,Nadie Sabe,Reggaeton,3.69
+1,2024-10-11,Drake,Hotline Bling,Hip-Hop,5.78
+1,2024-10-12,Taylor Swift,Style,Pop,5.35
+1,2024-10-13,Taylor Swift,Cruel Summer,Pop,4.64
+1,2024-10-14,Taylor Swift,Lover,Pop,4.86
+1,2024-10-14,The Weeknd,Starboy,Pop,2.19
+1,2024-10-14,Dua Lipa,Don't Start Now,Pop,3.85
+1,2024-10-15,Drake,Gods Plan,Hip-Hop,5.53
+1,2024-10-15,Karol G,TQG,Reggaeton,2.03
+1,2024-10-15,Taylor Swift,Cruel Summer,Pop,4.42
+1,2024-10-15,Drake,Headlines,Hip-Hop,4.57
+1,2024-10-16,Drake,Gods Plan,Hip-Hop,2.31
+1,2024-10-16,Arctic Monkeys,R U Mine?,Rock,2.67
+1,2024-10-16,Arctic Monkeys,R U Mine?,Rock,4.65
+1,2024-10-16,Dua Lipa,Levitating,Pop,3.12
+1,2024-10-17,Karol G,Provenza,Reggaeton,3.59
+1,2024-10-17,Drake,Gods Plan,Hip-Hop,4.92
+1,2024-10-18,Coldplay,Yellow,Rock,5.89
+1,2024-10-18,Taylor Swift,Blank Space,Pop,5.22
+1,2024-10-18,Bad Bunny,Monaco,Reggaeton,5.08
+1,2024-10-19,Drake,Hotline Bling,Hip-Hop,5.75
+1,2024-10-19,Dua Lipa,Don't Start Now,Pop,3.38
+1,2024-10-19,The Weeknd,Blinding Lights,Pop,3.64
+1,2024-10-19,Drake,One Dance,Hip-Hop,4.12
+1,2024-10-20,Bad Bunny,Un Preview,Reggaeton,3.02
+1,2024-10-20,Drake,Headlines,Hip-Hop,2.56
+1,2024-10-20,Dua Lipa,Levitating,Pop,5.23
+1,2024-10-20,Karol G,Provenza,Reggaeton,5.71
+1,2024-10-20,Drake,Hotline Bling,Hip-Hop,4.13
+1,2024-10-21,The Weeknd,Die For You,Pop,3.99
+1,2024-10-22,Karol G,Ocean,Reggaeton,3.75
+1,2024-10-22,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.81
+1,2024-10-22,Coldplay,Yellow,Rock,4.91
+1,2024-10-23,The Weeknd,Starboy,Pop,2.64
+1,2024-10-23,Bad Bunny,Un Preview,Reggaeton,2.66
+1,2024-10-23,Peso Pluma,PRC,Regional Mexicano,4.31
+1,2024-10-24,Dua Lipa,Levitating,Pop,5.67
+1,2024-10-24,Arctic Monkeys,505,Rock,4.53
+1,2024-10-26,Bad Bunny,Safaera,Reggaeton,3.3
+1,2024-10-27,Drake,One Dance,Hip-Hop,5.03
+1,2024-10-28,Drake,Hotline Bling,Hip-Hop,3.73
+1,2024-10-28,Dua Lipa,Don't Start Now,Pop,2.42
+1,2024-10-28,Dua Lipa,Levitating,Pop,5.67
+1,2024-10-28,Coldplay,Viva La Vida,Rock,3.28
+1,2024-10-28,Coldplay,Yellow,Rock,5.04
+1,2024-10-28,Arctic Monkeys,Do I Wanna Know?,Rock,2.2
+1,2024-10-29,Peso Pluma,PRC,Regional Mexicano,4.28
+1,2024-10-29,Kendrick Lamar,HUMBLE.,Hip-Hop,2.35
+1,2024-10-29,Karol G,Mi Ex Tenía Razón,Reggaeton,5.34
+1,2024-10-29,Bad Bunny,Safaera,Reggaeton,2.76
+1,2024-10-29,Coldplay,Yellow,Rock,2.44
+1,2024-10-29,Drake,Gods Plan,Hip-Hop,4.5
+1,2024-10-30,Karol G,Provenza,Reggaeton,4.32
+1,2024-10-30,Bad Bunny,Safaera,Reggaeton,2.37
+1,2024-10-30,Taylor Swift,Style,Pop,3.54
+1,2024-10-30,Peso Pluma,PRC,Regional Mexicano,5.39
+1,2024-10-31,Coldplay,Yellow,Rock,3.57
+1,2024-11-01,Drake,Gods Plan,Hip-Hop,5.89
+1,2024-11-01,Peso Pluma,Ella Baila Sola,Regional Mexicano,3.25
+1,2024-11-01,Kendrick Lamar,DNA.,Hip-Hop,5.58
+1,2024-11-02,Coldplay,Yellow,Rock,4.72
+1,2024-11-03,Bad Bunny,Un Preview,Reggaeton,4.19
+1,2024-11-04,Bad Bunny,Safaera,Reggaeton,5.88
+1,2024-11-04,Kendrick Lamar,DNA.,Hip-Hop,5.63
+1,2024-11-05,Dua Lipa,Don't Start Now,Pop,4.6
+1,2024-11-05,Drake,One Dance,Hip-Hop,4.13
+1,2024-11-05,Karol G,Mi Ex Tenía Razón,Reggaeton,2.8
+1,2024-11-05,Drake,Headlines,Hip-Hop,4.95
+1,2024-11-05,Arctic Monkeys,R U Mine?,Rock,5.52
+1,2024-11-06,Taylor Swift,Style,Pop,5.46
+1,2024-11-06,Drake,One Dance,Hip-Hop,2.86
+1,2024-11-06,Peso Pluma,PRC,Regional Mexicano,3.85
+1,2024-11-07,Taylor Swift,Anti-Hero,Pop,4.11
+1,2024-11-08,Arctic Monkeys,R U Mine?,Rock,3.33
+1,2024-11-08,Dua Lipa,Levitating,Pop,2.89
+1,2024-11-08,Peso Pluma,Ella Baila Sola,Regional Mexicano,2.11
+1,2024-11-09,Taylor Swift,Lover,Pop,4.1
+1,2024-11-09,Coldplay,Yellow,Rock,5.92
+1,2024-11-10,Drake,One Dance,Hip-Hop,5.95
+1,2024-11-10,Coldplay,Viva La Vida,Rock,5.37
+1,2024-11-10,Dua Lipa,Don't Start Now,Pop,5.78
+1,2024-11-11,Karol G,Mi Ex Tenía Razón,Reggaeton,5.87
+1,2024-11-11,Kendrick Lamar,Alright,Hip-Hop,4.19
+1,2024-11-11,The Weeknd,Starboy,Pop,5.41
+1,2024-11-11,Coldplay,Viva La Vida,Rock,3.62
+1,2024-11-12,Arctic Monkeys,Do I Wanna Know?,Rock,3.75
+1,2024-11-12,Taylor Swift,Lover,Pop,4.0
+1,2024-11-12,Peso Pluma,PRC,Regional Mexicano,5.29
+1,2024-11-12,Dua Lipa,Don't Start Now,Pop,2.27
+1,2024-11-13,Taylor Swift,Style,Pop,3.92
+1,2024-11-13,Karol G,Mi Ex Tenía Razón,Reggaeton,4.22
+1,2024-11-13,The Weeknd,Blinding Lights,Pop,5.89
+1,2024-11-14,Bad Bunny,Monaco,Reggaeton,2.31
+1,2024-11-14,Arctic Monkeys,R U Mine?,Rock,2.41
+1,2024-11-14,Coldplay,Viva La Vida,Rock,4.61
+1,2024-11-15,Taylor Swift,Anti-Hero,Pop,4.27
+1,2024-11-15,Coldplay,Viva La Vida,Rock,2.55
+1,2024-11-15,Arctic Monkeys,Fluorescent Adolescent,Rock,5.13
+1,2024-11-17,Arctic Monkeys,Fluorescent Adolescent,Rock,2.29
+1,2024-11-17,Peso Pluma,Ella Baila Sola,Regional Mexicano,5.88
+1,2024-11-17,Bad Bunny,Nadie Sabe,Reggaeton,3.07
+1,2024-11-18,Bad Bunny,Safaera,Reggaeton,3.39
+1,2024-11-18,Karol G,Provenza,Reggaeton,3.77
+1,2024-11-19,Bad Bunny,Un Preview,Reggaeton,5.74
+1,2024-11-19,Dua Lipa,Don't Start Now,Pop,4.86
+1,2024-11-19,The Weeknd,Starboy,Pop,3.2
+1,2024-11-19,The Weeknd,Die For You,Pop,5.16
+1,2024-11-19,Coldplay,Yellow,Rock,5.47
+1,2024-11-19,Coldplay,Yellow,Rock,3.18
+1,2024-11-20,Kendrick Lamar,Alright,Hip-Hop,4.24
+1,2024-11-20,Drake,Gods Plan,Hip-Hop,5.76
+1,2024-11-20,Kendrick Lamar,HUMBLE.,Hip-Hop,2.28
+1,2024-11-21,The Weeknd,Starboy,Pop,3.21
+1,2024-11-21,Bad Bunny,Safaera,Reggaeton,2.21
+1,2024-11-22,The Weeknd,Blinding Lights,Pop,5.94
+1,2024-11-22,The Weeknd,Save Your Tears,Pop,4.74
+1,2024-11-22,Dua Lipa,Levitating,Pop,4.38
+1,2024-11-22,Coldplay,Yellow,Rock,3.49
+1,2024-11-25,Peso Pluma,PRC,Regional Mexicano,5.08
+1,2024-11-26,The Weeknd,Starboy,Pop,2.35
+1,2024-11-26,The Weeknd,Starboy,Pop,5.85
+1,2024-11-26,Coldplay,Yellow,Rock,5.3
+1,2024-11-26,The Weeknd,Starboy,Pop,3.3
+1,2024-11-27,Coldplay,Viva La Vida,Rock,2.14
+1,2024-11-28,Bad Bunny,Un Preview,Reggaeton,5.72
+1,2024-11-28,The Weeknd,Blinding Lights,Pop,4.54
+1,2024-11-29,Bad Bunny,Monaco,Reggaeton,4.97
+1,2024-11-29,Dua Lipa,Levitating,Pop,3.76
+1,2024-12-01,Dua Lipa,Levitating,Pop,2.9
+1,2024-12-01,Dua Lipa,Don't Start Now,Pop,3.48
+1,2024-12-01,Dua Lipa,Levitating,Pop,4.63
+1,2024-12-02,Bad Bunny,Nadie Sabe,Reggaeton,3.99
+1,2024-12-03,Coldplay,Yellow,Rock,5.0
+1,2024-12-04,The Weeknd,Starboy,Pop,5.13
+1,2024-12-06,Drake,Gods Plan,Hip-Hop,3.39
+1,2024-12-06,Dua Lipa,Don't Start Now,Pop,2.38
+1,2024-12-06,Taylor Swift,Cruel Summer,Pop,5.0
+1,2024-12-06,Karol G,Ocean,Reggaeton,2.59
+1,2024-12-06,Peso Pluma,PRC,Regional Mexicano,3.89
+1,2024-12-06,Taylor Swift,Style,Pop,4.56
+1,2024-12-07,The Weeknd,Starboy,Pop,2.34
+1,2024-12-07,The Weeknd,Starboy,Pop,5.12
+1,2024-12-08,Karol G,Ocean,Reggaeton,3.76
+1,2024-12-08,Taylor Swift,Lover,Pop,4.07
+1,2024-12-08,The Weeknd,Die For You,Pop,4.02
+1,2024-12-09,Karol G,TQG,Reggaeton,3.73
+1,2024-12-09,The Weeknd,Starboy,Pop,3.25
+1,2024-12-09,Drake,Headlines,Hip-Hop,5.27
+1,2024-12-09,Drake,Started From The Bottom,Hip-Hop,4.02
+1,2024-12-10,Arctic Monkeys,Do I Wanna Know?,Rock,5.88
+1,2024-12-10,Dua Lipa,Levitating,Pop,5.79
+1,2024-12-11,Taylor Swift,Style,Pop,5.36
+1,2024-12-12,Kendrick Lamar,DNA.,Hip-Hop,3.81
+1,2024-12-12,Drake,Hotline Bling,Hip-Hop,4.97
+1,2024-12-13,Kendrick Lamar,HUMBLE.,Hip-Hop,5.85
+1,2024-12-13,Kendrick Lamar,Alright,Hip-Hop,2.42
+1,2024-12-14,Taylor Swift,Blank Space,Pop,2.19
+1,2024-12-14,Bad Bunny,Monaco,Reggaeton,3.85
+1,2024-12-14,Dua Lipa,Don't Start Now,Pop,4.6
+1,2024-12-14,The Weeknd,Save Your Tears,Pop,2.52
+1,2024-12-14,Karol G,Mi Ex Tenía Razón,Reggaeton,3.71
+1,2024-12-15,Arctic Monkeys,R U Mine?,Rock,2.57
+1,2024-12-16,Drake,One Dance,Hip-Hop,2.97
+1,2024-12-16,The Weeknd,Save Your Tears,Pop,4.7
+1,2024-12-16,Taylor Swift,Style,Pop,5.0
+1,2024-12-16,The Weeknd,Starboy,Pop,5.69
+1,2024-12-17,Dua Lipa,Levitating,Pop,2.94
+1,2024-12-17,Peso Pluma,PRC,Regional Mexicano,3.24
+1,2024-12-18,Dua Lipa,Levitating,Pop,3.36
+1,2024-12-21,Kendrick Lamar,DNA.,Hip-Hop,4.98
+1,2024-12-21,Karol G,Provenza,Reggaeton,3.99
+1,2024-12-22,Coldplay,Viva La Vida,Rock,5.0
+1,2024-12-22,Peso Pluma,PRC,Regional Mexicano,3.9
+1,2024-12-22,Taylor Swift,Style,Pop,2.49
+1,2024-12-23,The Weeknd,Starboy,Pop,3.22
+1,2024-12-24,Taylor Swift,Style,Pop,2.88
+1,2024-12-24,Bad Bunny,Monaco,Reggaeton,4.31
+1,2024-12-24,Peso Pluma,PRC,Regional Mexicano,4.09
+1,2024-12-25,Dua Lipa,Don't Start Now,Pop,4.5
+1,2024-12-25,Bad Bunny,Nadie Sabe,Reggaeton,3.1
+1,2024-12-25,Kendrick Lamar,HUMBLE.,Hip-Hop,4.55
+1,2024-12-26,Bad Bunny,Nadie Sabe,Reggaeton,2.21
+1,2024-12-26,Coldplay,Yellow,Rock,3.51
+1,2024-12-27,Dua Lipa,Levitating,Pop,2.45
+1,2024-12-28,Peso Pluma,PRC,Regional Mexicano,2.61
+1,2024-12-28,Peso Pluma,PRC,Regional Mexicano,2.91
+1,2024-12-29,Coldplay,Yellow,Rock,4.65
+1,2024-12-29,The Weeknd,Blinding Lights,Pop,2.18
+1,2024-12-29,Arctic Monkeys,505,Rock,5.82
+1,2024-12-29,Coldplay,Yellow,Rock,3.84
+1,2024-12-29,Bad Bunny,Monaco,Reggaeton,4.23
+1,2024-12-29,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.29
+1,2024-12-30,Arctic Monkeys,505,Rock,3.95
+1,2024-12-30,Peso Pluma,Ella Baila Sola,Regional Mexicano,4.68
+1,2024-12-30,Dua Lipa,Don't Start Now,Pop,3.48
+1,2024-12-30,Drake,One Dance,Hip-Hop,2.66
+1,2024-12-30,The Weeknd,Save Your Tears,Pop,3.91
+1,2024-12-30,Kendrick Lamar,Alright,Hip-Hop,5.27
+1,2024-12-31,The Weeknd,Starboy,Pop,2.33
+1,2024-12-31,Karol G,Ocean,Reggaeton,2.92
+1,2024-12-31,Peso Pluma,PRC,Regional Mexicano,4.11
+1,2024-12-31,Drake,Hotline Bling,Hip-Hop,5.29
